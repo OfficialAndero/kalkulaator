@@ -1,0 +1,90 @@
+ 
+body {
+    background: #f0f4f8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.Calculator {
+    width: 260px;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.Calculator h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+form {
+    display: grid;
+    grid-template-columns: repeat(4, 60px);
+    gap: 10px;
+    justify-content: center;
+}
+
+#display {
+    grid-column: span 4;
+    height: 60px;
+    font-size: 22px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    text-align: right;
+    background: #f9f9f9;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+}
+
+button {
+    width: 60px;
+    height: 60px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #e0e0e0;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+button:hover {
+    background: #d4d4d4;
+    transform: scale(1.1);
+}
+
+button:active {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+#operatorPlus, #operatorMinus, #operatorTimes {
+    background: #ffb74d;
+    color: white;
+}
+
+#operatorPlus:hover, #operatorMinus:hover, #operatorTimes:hover {
+    background: #ffa726;
+}
+
+#clearDisplay {
+    background: #ef5350;
+    color: white;
+}
+
+#clearDisplay:hover {
+    background: #e53935;
+}
+
+#calculateResult {
+    background: #66bb6a;
+    color: white;
+}
+
+#calculateResult:hover {
+    background: #43a047;
+}
